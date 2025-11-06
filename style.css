@@ -1,0 +1,35 @@
+
+
+/* Minimal local styles (Tailwind is provided via CDN in index.html).
+   This file previously contained a list of Tailwind utility classes (not valid CSS) which could
+   cause problems when loaded. Replaced with lightweight, valid CSS to improve defaults.
+*/
+
+:root {
+  --app-bg: #be86ac; /* slate-50-ish */
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--app-bg);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* subtle focus ring for accessible keyboard navigation */
+button:focus, input:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(225, 225, 233, 0.899);
+  border-radius: 0.75rem;
+}
+
+/* make list placeholder slightly smaller */
+ul[aria-label='Tasks'] li.text-center {
+  color: #94a3b8;
+}
+
